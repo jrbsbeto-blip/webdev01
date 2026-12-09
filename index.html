@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+	
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML & CSS GUIDE</title>
+
+	<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+	<header>
+		<img src="images/logoJrbs.jpg" alt="Logo jrbs" >
+
+			<h1>HTML & CSS GUIDE</h1>
+			<p>A beginners getting started</p>
+
+		<nav>
+			<a href="#HTML">HTML</a> 
+			<a href="#CSS">CSS</a> 
+			<a href="#Examples">Examples</a>
+		</nav>
+	</header>
+
+	<main>
+		<div class="top-container">
+			<div class="left-column">
+				<section class="info-box">
+					<img src="images/html.png" alt="Logo html">
+
+					<h2>What is HTML?</h2>
+					
+					<p style="text-align: left; margin-right: 20%; padding: 10px;">
+						HTML (HyperText Markup Language) is the standard language used to create and structure the content of web pages. 
+						It is not a programming language, but rather a markup language that organizes and gives meaning to information so web browsers can display it properly. 
+					</p>
+
+					<h2> Basic HTML Document Structure </h2>
+
+						<img src="images/html-structure.png" alt="HTML structure" class="img html-structure">
+
+					<div class="p" style="text-align: justify; margin-right: 20%;">
+						<p> <strong> &lt;!DOCTYPE html&gt; (Document Type Declaration):</strong> This is a required instruction placed on the very first line of the file. It tells the web browser that the page is written in HTML5, ensuring the browser renders the layout and modern CSS rules properly instead of falling back to an older compatibility mode.</p>
+						<p><strong>&lt;html&gt; (The Root Element):</strong> This is the main container tag that wraps around all the content on the entire webpage. Every other HTML element—except the DOCTYPE declaration—must be placed inside the opening &lt;html&gt; and closing &lt;/html&gt; tags.</p>
+						<p><strong>&lt;head&gt; (The Document Head):</strong> The &lt;head&gt; section holds technical information, page settings, and links to external files (such as your .css stylesheet). Nothing inside the &lt;head&gt; is displayed on the main webpage screen; instead, it gives instructions to web browsers and search engines.</p>
+						<P><strong> &lt;meta charset="utf-8"&gt; (Character Encoding):</strong> This metadata tag defines the character set used by the webpage. Setting it to UTF-8 ensures that standard letters, numbers, punctuation, accents, and special symbols display accurately across all devices without turning into broken characters.</P>
+						<p><strong> &lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt; (Responsive Viewport):</strong> This tag controls how the webpage scales on different screen sizes. Setting width=device-width matches the page width to the device's screen (such as a phone or laptop), while initial-scale=1 sets the default zoom level to 100% for mobile-friendly viewing.</p>
+						<p><strong>&lt;title&gt;HTML & CSS GUIDE&lt;/title&gt; (Page Title):</strong> This is the only element inside the &lt;head&gt; visible to the user. It sets the text displayed on the browser tab at the top of the window and provides the default name when a user bookmarks the page.</p>
+						
+						<br>
+
+						<p><strong>Tips for HTML Structure</strong></p>
+						<p style="text-align: center; font-style: italic; font-size: 16px;">
+							"Additionally, &lt;meta&gt; tags for <strong>description, keywords, and author</strong> are placed inside the &lt;head&gt; to summarize the webpage's topic, define search terms, and credit the creator of the website."
+						</p>
+					</div>
+
+				</section>
+		
+
+				<section class="info-box">
+					<img src="images/csslogo.jpg" alt="logo CSS">
+
+					<h2>What is CSS?</h2>
+					
+					<p>CSS (Cascading Style Sheets) is a style sheet language used to control the visual presentation,
+						design, and layout of web pages. <br>
+						Alongside HTML and JavaScript, it is one of the three core technologies of the World Wide Web.
+					</p>
+					<H2>Basic CSS Structure</H2>
+
+					<img src="images/css-structure.png" alt="CSS structure" class="img css-structure">
+					<div class="p" style="text-align: justify; margin-right: 20%;">
+						<p><strong>.info-box .html-structure (Descendant Class Selector):</strong> This selector targets any element with the class html-structure placed inside an .info-box container. Using two classes together increases CSS specificity, ensuring this rule overrides more general image rules on the page.</p>
+						<p><strong>float: none; (Clearing Float Behavior):</strong> This cancels any inherited floating alignment (such as float: right), stopping text from wrapping awkwardly around the image and keeping it aligned with the normal document flow.</p>
+						<p><strong>display: block; (Block-Level Display):</strong> By default, images are inline elements. Setting display: block forces the image onto its own dedicated line so it sits cleanly below the heading and above the explanation paragraphs. </p>
+						<p><strong>width: 78%; & height: auto; (Relative Sizing & Aspect Ratio):</strong> Using a percentage (%) makes the image width responsive relative to its parent container, while height: auto automatically scales the height so the screenshot never looks stretched or distorted.</p>
+						<p><strong>margin: 5px; & padding: 5px; (Box Model Spacing in Pixels):</strong> Using pixels (px) sets fixed spacing around the element—padding creates inner breathing room inside the image border, while margin adds outer space separating the image from surrounding text.
+						</p>
+
+						<br>
+						<P><strong>Ways to Use CSS</strong></P>
+						<p style="text-align: center; font-style: italic; font-size: 16px;">"CSS can be applied in three ways: <strong>Inline CSS</strong> (placed directly inside an HTML tag using the style attribute), <strong>Internal CSS</strong> (written inside a &lt;style&gt; tag within the &lt;head&gt; for a single page), and <strong>External CSS</strong> (stored in a separate .css file and linked via &lt;link&gt; in the &lt;head&gt;, which is the industry standard used across this website)."
+						</p>
+
+
+					</div>
+				</section>
+
+			</div>
+
+			<aside class="sidebar">
+
+				<h2>Quicklinks</h2>
+				<br>
+
+				<ul>
+					<li><a href="https://w3schools.com">W3schools</a></li>
+					<li><a href="https://mozilla.org">MDN Webdocs</a></li>
+					<li><a href="#html-section">Tutorial</a></li>
+					<li><a href="https://sublimetext.com">Sublime Text</a></li>
+					<li><a href="https://jrbsbeto-blip.github.io/webdisign01/">Link to FTP upload</a></li>
+				</ul>
+
+			</aside>
+		
+		</div>
+
+
+	</main>
+
+	<section id="html-section" class="full-width-box">
+    	<h2>HTML</h2>
+    	<p class="section-subtitle">Basic HTML Structure &amp; Practical Elements</p>
+    
+    	<p>Every <abbr title="HyperText Markup Language">HTML</abbr> document starts with a <code>&lt;!DOCTYPE html&gt;</code> declaration, which informs the web browser about the HTML version being used.</p>
+
+    	<!-- use caracters to show exemple of code-->
+    	<div class="code-example-box1">
+        	<p>&lt;h1&gt;This is a heading 1 &lt;/h1&gt;</p>
+    	</div>
+		<p>Adding a class in HTML allows you to assign the same label to different elements, making the page structure easier to manage.</p>
+
+
+		<div class="code-exemple-box2">
+			<h3><span class ="letter-h">H</span><span class ="letter-t">T</span><span class = "letter-m">M</span><span class = "letter-l">L</span></h3>
+
+		</div>
+
+		<div class="type-of-list">
+
+			<div class="list-column">
+
+				<!-- type of unordened list-->
+				<h4>Essential Web tools</h4>
+		
+				<ul>
+					<li>Text Editor</li>
+					<li>Web Browser</li>
+					<li>FTP Client</li>
+				</ul>
+			</div>
+
+			<div class="list-column">
+				<!-- type of ordened list-->
+				<h4>Steps to Build a Webpage</h4>
+				<ol>
+					<li> Structure content with HTML</li>
+					<li> Style layout with CSS</li>
+					<li> Validate code with W3C</li>
+				</ol>
+			</div>
+
+			<div class="list-column">
+				<!-- type of description list-->
+				<h4>Core Web Acronyms </h4>
+				<dl>
+					<dt>HTML:</dt>
+						<dd>The standard markup language for web pages.</dd>
+					<dt>URL:</dt>
+						<dd>Uniform Resource Locator</dd>
+					<dt>FTP:</dt>
+						<dd>Protocol used to transfer files to a server.</dd>
+				</dl>
+			</div>
+
+		</div>
+		
+		<table class="table-box">
+
+				<caption>Essential HTML Elements Reference</caption>
+
+				<thead>
+					<tr>
+						<th>Tags</th>
+						<th>Category</th>
+						<th>Purpose</th>
+					</tr>
+				</thead>
+
+				<tbody>
+					<tr>
+						<td>&lt;p&gt;</td>
+						<td>Text Content</td>
+						<td>Groups sentences into a standard block paragraph.</td>
+					</tr>
+					<tr>
+						<td>&lt;a href=""&gt;</td>
+						<td>Navigation</td>
+						<td>Creates a clickable hyperlink to internal or external pages.</td>
+					</tr>
+
+					<tr>
+						<td>&lt;img&gt;</td>
+						<td>Media</td>
+						<td>Embeds an external or local image file into the document.</td>
+					</tr>
+				</tbody>
+		</table>
+
+		<br>
+
+		<!-- contact form -->
+		<h5>Contact Form</h5>
+
+		<form action="submit_form.php" method="post" class="form-box">
+			<label for="name">Name:</label>
+			<input type="text" id="name" name="name" required>
+
+			<label for="email">Email:</label>
+			<input type="email" id="email" name="email" required>
+
+			<label for="phone">Phone:</label>
+			<input type="tel" id="phone" name="phone" required>
+
+			<button type="submit" style="color: #ffffff;">Submit</button>
+		</form>
+
+		<div class="blockquote-box">
+			<blockquote>
+				<p>"First, solve the problem. Then, write the code."</p>
+				<cite>John Johnson</cite>
+			</blockquote>
+		</div>
+
+		<p>Special HTML Hex Characters: Copyright &#x00A9; , Registered Trademark &#x00AE; , Euro Currency &#x20AC; , and Star Symbol &#x2605;.</p>
+
+
+	</section>
+
+	<section id="CSS-section" class="full-width-box1">
+    	<h2>CSS</h2>
+    	<p>Basic CSS Syntax &amp; Practical Elements</p>
+    
+    	<p><abbr title="Cascading Style Sheets">CSS</abbr> is used to style and layout web pages. It controls the visual presentation of HTML elements.</p>
+		
+    	<!-- use span classes for syntax highlighting -->
+    	<div class="code-example-box2">
+			<span class="code-tag">.code-example-box2 &#123;</span> <br>
+            <span class="code-property"> background-color</span>:<span class="code-value"> #0a3668</span>; <br>
+            <span class="code-property"> color</span>: <span class="code-value"> #ffffff</span>;<br>
+            <span class="code-property"> font-family</span>: <span class="code-value"> Georgia, 'Times New Roman', serif</span>; <br>
+            <span class="code-property"> padding</span>: <span class="code-value"> 25px</span>; <br>
+            <span class="code-property"> margin</span>: <span class="code-value"> 20px</span>; <br>
+            <span class="code-property"> width</span>: <span class="code-value"> 45%</span>;	<br>
+            <span class="code-property"> text-align</span>: <span class="code-value"> left</span>; <br>
+            <span class="code-property"> font-size</span>: <span class="code-value"> 20px</span>; <br>
+        	<span class="code-tag">&#125;</span>
+    	</div>
+
+		<div id="code-example-box3">
+			<span class="demo-CSS">"CSS Position Demo"</span>
+			<p>Pseudo-classes for Links</p>
+
+			<ol>
+				<li><a href="#html-section"><span class="code-pseudo1">a:link</span></a>
+				<p>Defines the default appearance of a link before the user has ever clicked on it. It is commonly used to set the initial text color and control whether the link appears underlined.</p></li>
+				<li><a href="#html-section"><span class="code-pseudo2">a:visited</span></a>
+				<p>Changes the style of a link after the user has already clicked and visited that destination URL. This gives clear visual feedback so users know which pages they have already explored.</p></li>
+				<li><a href="#html-section"><span class="code-pseudo3">a:hover</span></a>
+				<p>Applies a temporary visual change when the user moves their mouse cursor over the link without clicking. Changing the color, background, or adding an underline signals that the text is interactive and clickable.</p></li>
+				<li><a href="#html-section"><span class="code-pseudo4">a:active</span></a>
+				<p>Controls how the link looks during the exact split-second the user presses and holds down the mouse button on it. It provides immediate tactile feedback confirming the click action.</p></li>
+			</ol>
+
+		</div>
+	
+	</section>
+
+
+	<div class="back-to-top">
+		<a href="#top"><span style="color: #ffffff; font-size: 24px;">&uArr;</span></a>
+	</div>
+
+    <footer class="footer">
+		
+		<small>CIFET &copy; copyright Jose Roberto 2026</small>
+		
+	</footer>
+
+	
+
+</body>
+</html>
